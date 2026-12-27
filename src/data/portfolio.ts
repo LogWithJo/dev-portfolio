@@ -3,6 +3,8 @@ export const portfolioData = {
   handle: "LogWithJo",
   phone: "01277731886",
   email: "logwithjo@gmail.com",
+  resumeUrl:
+    "https://drive.google.com/file/d/1m8KoDs73HyhsYksOXfl1fZme96QeXRGG/view",
   about:
     "I’m Youssef, a full-stack developer based in Cairo. I spend most of my time building production web apps with React, TypeScript, and Supabase—trying to keep the architecture clean and the UX fast. Outside of shipping projects, I solve daily algorithmic challenges on Codewars to keep my problem-solving sharp, and I live inside Ubuntu Linux tweaking my workflow to stay organized.",
   location: "Cairo, Egypt",

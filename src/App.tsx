@@ -5,6 +5,7 @@ import {
   Check,
   Clipboard,
   Code2,
+  Download,
   ExternalLink,
   GitFork,
   Mail,
@@ -193,6 +194,15 @@ function App() {
                 className={buttonVariants({ variant: "outline" })}
               >
                 Contact Me
+              </a>
+              <a
+                href={portfolioData.resumeUrl}
+                target="_blank"
+                rel="noreferrer"
+                className={buttonVariants({ variant: "outline" })}
+              >
+                <Download className="size-4" />
+                Download CV
               </a>
             </div>
 
