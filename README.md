@@ -1,32 +1,63 @@
-# React + TypeScript + Vite
+# Youssef Ashraf (`LogWithJo`) — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal developer portfolio showcasing full-stack web applications, technical stack, and a working contact form powered by Web3Forms. Built with a clean, dark-mode minimalist design inspired by Linear and Vercel.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dark-mode minimalist UI** built with Tailwind CSS and `shadcn/ui`
+- **Featured Projects section** with mini case studies (problem/solution summaries, tech badges, live demo & repo links)
+- **Grouped Tech Stack** covering Frontend, Backend/Database, and Architecture/Tools
+- **Working Contact Form** wired to **Web3Forms** with submission loading, success, and error states
+- **One-click Copy Email** button with instant feedback
+- **Fully responsive** across desktop, tablet, and mobile
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework:** React, TypeScript, Vite
+- **Styling:** Tailwind CSS, `shadcn/ui`
+- **Icons:** `lucide-react`
+- **Form Handling:** Web3Forms
 
-## Expanding the Oxlint configuration
+## 🚀 Featured Projects
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- **LandIt** — Full-stack job application & offer comparison tracker (`React 19`, `TypeScript`, `Supabase`, `PostgreSQL RLS`, `TanStack Query`)
+- **Renue** — Dual-currency (EGP/USD) subscription manager built with Feature-Sliced Design (`React`, `TypeScript`, `FSD`, `Supabase`, `Zod`)
+- **vite-tanstack-fsd-template** — Starter template with FSD, bilingual i18n (AR/EN), and Supabase Auth (`Vite`, `TypeScript`, `TanStack Router`, `shadcn/ui`)
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## 📦 Local Setup
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/LogWithJo/portfolio.git
+   cd portfolio
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   pnpm install
+   ```
+
+3. **Configure environment variables**
+   Create a `.env` file in the project root (see `.env.example`):
+
+   ```env
+   VITE_WEB3FORMS_ACCESS_KEY=your_web3forms_access_key
+   ```
+
+4. **Start the development server**
+
+   ```bash
+   pnpm dev
+   ```
+
+5. **Build for production**
+   ```bash
+   pnpm build
+   ```
+
+## ⚙️ Customization
+
+- **Personal photo:** Replace `public/profile.jpg` with your own image.
+- **Projects, links & content:** Update `src/data/portfolio.ts`.
